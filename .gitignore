@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment
+backend/.env
+.env
+
+# Build
+frontend/build/
+
+# Logs
+logs/
+*.log
+
+# Uploads & screenshots
+uploads/
+screenshots/
+
+# OS
+.DS_Store
+Thumbs.db

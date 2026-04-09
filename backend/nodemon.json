@@ -1,0 +1,20 @@
+{
+  "watch": [
+    "server.js",
+    "agents",
+    "config",
+    "controllers",
+    "models",
+    "routes",
+    "services",
+    "utils"
+  ],
+  "ignore": [
+    "../logs/*",
+    "../uploads/*",
+    "../screenshots/*",
+    "node_modules/*",
+    ".env"
+  ],
+  "ext": "js,json"
+}
