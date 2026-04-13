@@ -49,7 +49,7 @@ ai-job-agent/
 
 ## Setup
 
-### 1. Install dependencies
+### 1. Install dependencie
 
 Backend:
 ```bash
